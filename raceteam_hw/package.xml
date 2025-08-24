@@ -4,7 +4,7 @@
   <name>raceteam_hw</name>
   <version>0.0.0</version>
   <description>raceteam HW question 2</description>
-  <maintainer email="danielshencool@gmail.com">root</maintainer>
+  <maintainer email="gdteyuj123@gmail.com">root</maintainer>
   <license>MIT License</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
