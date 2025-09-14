@@ -1,0 +1,36 @@
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Color: 160;160;160
+      Alpha: 0.5
+
+    - Class: rviz_default_plugins/Marker
+      Name: Track
+      Topic: /track_boundary
+      Enabled: true
+
+    - Class: rviz_default_plugins/Marker
+      Name: Car
+      Topic: /car/marker
+      Enabled: true
+
+    - Class: rviz_default_plugins/Pose
+      Name: CarPose
+      Topic: /car/pose
+      Enabled: true
+      Shape: Arrow
+      Color: 0;255;0
+      Alpha: 1.0
+
+  Global Options:
+    Fixed Frame: map
+
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 15
+
